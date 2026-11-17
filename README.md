@@ -69,8 +69,7 @@ mvn allure:serve                       # open the Allure report
 
 ## CI
 
-Every push and pull request runs the full suite in headless Chrome on GitHub Actions; a scheduled daily run
-catches changes on the live site, and the smoke suite can be started manually. The Allure report is published to
+The GitHub Actions workflow runs the full regression or the smoke suite in headless Chrome on demand. The Allure report is published to
 [GitHub Pages](https://s4ytv4n.github.io/selenium-java-ecommerce-framework/).
 
 ## Author
